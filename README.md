@@ -168,13 +168,13 @@ My interests revolve around building efficient, reliable, and high-performance d
 
 ---
 
-## 📈 Contribution Activity
+<!-- ## 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sivaneshmurthi&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 </p>
 
----
+--- -->
 
 ## 🐍 Contribution Snake
 
