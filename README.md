@@ -158,12 +158,12 @@ My interests revolve around building efficient, reliable, and high-performance d
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivaneshmurthiusofficial-maker&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaneshmurthiusofficial-maker&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivaneshmurthi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaneshmurthi&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=sivaneshmurthiusofficial-maker&theme=tokyonight&hide_border=true"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=sivaneshmurthi&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -171,7 +171,7 @@ My interests revolve around building efficient, reliable, and high-performance d
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sivaneshmurthiusofficial-maker&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sivaneshmurthi&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 </p>
 
 ---
@@ -180,9 +180,9 @@ My interests revolve around building efficient, reliable, and high-performance d
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sivaneshmurthiusofficial-maker/sivaneshmurthiusofficial-maker/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sivaneshmurthiusofficial-maker/sivaneshmurthiusofficial-maker/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sivaneshmurthiusofficial-maker/sivaneshmurthiusofficial-maker/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sivaneshmurthi/sivaneshmurthi/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sivaneshmurthi/sivaneshmurthi/output/github-contribution-grid-snake.svg"/>
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sivaneshmurthi/sivaneshmurthi/output/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
 ---
@@ -204,10 +204,10 @@ My interests revolve around building efficient, reliable, and high-performance d
 I'm always interested in discussing hardware engineering, computer architecture, emerging technologies, and opportunities to collaborate on meaningful projects.
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+  <a href="https://linkedin.com/in/sivaneshmurthi">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:sivanesh.murthi@ufl.edu">
+  <a href="mailto:sivaneshmurthiusofficial@gmail.com">
     <img src="https://img.shields.io/badge/Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
