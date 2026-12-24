@@ -65,16 +65,21 @@ My interests revolve around building efficient, reliable, and high-performance d
 
 ## 💻 Technical Toolbox
 
+
 ### Hardware Design & Verification
 
 <p>
   <img src="https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/SystemVerilog-0369A1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/VHDL-9333EA?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/UVM-7C3AED?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RTL_Design-0891B2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/FPGA-047857?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ASIC-B45309?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SoC-475569?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white"/>
 </p>
+
 
 ### Programming & Scripting
 
@@ -82,10 +87,14 @@ My interests revolve around building efficient, reliable, and high-performance d
   <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,matlab&theme=dark"/>
 </p>
 
+
 ### EDA, Simulation & Architecture
 
 <p>
-  <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Intel_Quartus_Prime-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Questa_Sim-009999?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AMD_Vivado-E01F27?style=for-the-badge&logo=amd&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microchip_Studio-CC0000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Yosys-334155?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/nextpnr-0F766E?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/gem5-DC2626?style=for-the-badge"/>
@@ -94,10 +103,42 @@ My interests revolve around building efficient, reliable, and high-performance d
   <img src="https://img.shields.io/badge/Icarus_Verilog-475569?style=for-the-badge"/>
 </p>
 
+
 ### Development Environment
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode,latex&theme=dark"/>
+</p>
+
+
+### Hardware Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Intel_MAX_10-0071C5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HaHa_3X-334155?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Lattice_iCE40-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Tenstorrent_N300-111827?style=for-the-badge"/>
+</p>
+
+
+### Hardware Security & Reliability
+
+<p>
+  <img src="https://img.shields.io/badge/Side_Channel_Analysis-DC2626?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SPA_&_DPA-9333EA?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Fault_Injection-B45309?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Hardware_Reliability-047857?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RSA_&_DES-334155?style=for-the-badge"/>
+</p>
+
+
+### Testing & Instrumentation
+
+<p>
+  <img src="https://img.shields.io/badge/Analog_Discovery_3-0369A1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/WaveForms-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Oscilloscope-047857?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Logic_Analyzer-7C3AED?style=for-the-badge"/>
 </p>
 
 ---
@@ -117,12 +158,12 @@ My interests revolve around building efficient, reliable, and high-performance d
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sivaneshmurthiusofficial-maker&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivaneshmurthiusofficial-maker&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=sivaneshmurthiusofficial-maker&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -130,7 +171,7 @@ My interests revolve around building efficient, reliable, and high-performance d
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sivaneshmurthiusofficial-maker&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 </p>
 
 ---
@@ -139,12 +180,11 @@ My interests revolve around building efficient, reliable, and high-performance d
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sivaneshmurthiusofficial-maker/sivaneshmurthiusofficial-maker/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sivaneshmurthiusofficial-maker/sivaneshmurthiusofficial-maker/output/github-contribution-grid-snake.svg"/>
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sivaneshmurthiusofficial-maker/sivaneshmurthiusofficial-maker/output/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
-
 ---
 
 ## 🎯 Currently Exploring
