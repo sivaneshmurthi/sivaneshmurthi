@@ -1,7 +1,7 @@
 
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=230&section=header&text=Sivanesh%20Murthi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Design%20%7C%20Verify%20%7C%20Optimize%20%7C%20Accelerate&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=230&section=header&text=Sivanesh%20Murthi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electrical%20and%20Computer%20Engineering%20Student%20%7C%20RTL%20Design%20%26%20Verification%20%7C%20Computer%20Architecture&descAlignY=58&descSize=16" width="100%" alt="Sivanesh Murthi, Electrical and Computer Engineering Student, RTL Design and Verification, Computer Architecture"/>
 </p>
 
 <!-- Animated Typing -->
