@@ -185,6 +185,7 @@ My interests revolve around building efficient, reliable, and high-performance d
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sivaneshmurthi/sivaneshmurthi/output/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
+
 ---
 
 ## 🎯 Currently Exploring
